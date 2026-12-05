@@ -21,7 +21,26 @@ I'm a passionate fresher interested in software development and data analytics. 
 
 ## 📂 Projects
 
-I'm currently building projects to improve my programming and analytical skills. More projects will be added soon!
+## 📂 Projects
+
+### 1. Digital Book Store Management System
+**Technologies:** Java, MySQL, HTML, CSS, JavaScript
+
+- Developed a database-driven book management web application.
+- Implemented Admin and User roles.
+- Managed book inventory, issue history, and availability.
+- Designed a responsive user interface.
+
+**GitHub Repository:** Coming soon
+
+### 2. Online Book Store Website
+**Technologies:** HTML, CSS, JavaScript
+
+- Developed an interactive online bookstore website.
+- Created book catalog browsing functionality.
+- Implemented shopping cart operations using JavaScript.
+
+**GitHub Repository:** Coming soon
 
 ## 📫 Connect With Me
 
