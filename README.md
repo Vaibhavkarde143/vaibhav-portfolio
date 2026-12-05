@@ -21,8 +21,6 @@ I'm a passionate fresher interested in software development and data analytics. 
 
 ## 📂 Projects
 
-## 📂 Projects
-
 ### 1. Digital Book Store Management System
 **Technologies:** Java, MySQL, HTML, CSS, JavaScript
 
