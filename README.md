@@ -38,7 +38,7 @@ I'm a passionate fresher interested in software development and data analytics. 
 - Created book catalog browsing functionality.
 - Implemented shopping cart operations using JavaScript.
 
-**GitHub Repository:** Coming soon
+**GitHub Repository:** [1.](https://github.com/Vaibhavkarde143/digital-book-store-management-system)
 
 ## 📫 Connect With Me
 
